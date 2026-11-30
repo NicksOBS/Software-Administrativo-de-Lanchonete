@@ -42,34 +42,6 @@ A organização em camadas segue a arquitetura da seção 7 do documento: a
 interface chama os serviços, os serviços chamam os repositórios, e só os
 repositórios conhecem o SQL.
 
-## Estado atual do MVP
-
-| Requisito | Situação |
-|-----------|----------|
-| RF01 login e cadastro de usuários | feito |
-| RNF08 senhas com hash (PBKDF2) | feito |
-| Banco SQLite com todas as tabelas | feito |
-| Tela principal com 4 opções | feita (Produtos, Clientes e Vendas têm tela; completa) |
-| RF04 categorias (criar, renomear, remover) | feito |
-| RF05 produtos (cadastrar, editar, remover) | feito |
-| RF06 pesquisa de produtos (nome ou categoria, sem acento) | feito |
-| RF02, RF03 registro de vendas | feito |
-| RN02 desconto de 15% | feito (valor mínimo definido pelo botão "Desconto") |
-| RF07 cadastro de clientes (código único) | feito |
-| RF08 pesquisa de clientes por código ou nome | feito |
-| RF09 lista de clientes com o que cada um deve | feito |
-| RF11 "Pagou": pagamento total ou parcial da dívida | feito |
-| RN01 limite de dívida | feito (cliente bloqueado não compra no fiado) |
-| RN03 crédito do cliente | feito (depósito e uso nas compras) |
-| RF10 venda no fiado | feito |
-| RF12 iniciar e encerrar o expediente (gera a planilha .xlsx) | feito |
-| RF13 planilha com produto, categoria, quantidade, valor e subtotais por forma | feito |
-| RF14 escolha da pasta das planilhas | feito |
-| RF15 quantidade vendida no dia e no mês anterior | feito (também "Este mês") |
-| RNF01 salvamento automático (60 s, configurável) | feito |
-| RNF02 aviso ao fechar com expediente aberto | feito |
-| RNF04 calculadora (`=(3*4,50)`) nos campos de valor | feito |
-
 ## Decisões de implementação
 
 - Dinheiro é guardado em **centavos** (inteiros) para evitar erros de
