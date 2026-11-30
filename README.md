@@ -23,21 +23,6 @@ de dados é criado automaticamente em `data/lanchonete.db`.
 python -m pytest
 ```
 
-## Estrutura
-
-```
-main.py            ponto de entrada
-src/
-  config.py        caminhos e nome do app
-  errors.py        erros de negócio (mensagens para o usuário)
-  database.py      schema SQLite (seção 9.2 do documento) e conexão
-  repos/           camada de persistência (SQL fica só aqui)
-  services/        regras de negócio (login, hash de senha, ...)
-  ui/              telas CustomTkinter
-  export/          gerador de planilhas (próximas etapas)
-tests/             testes automatizados (pytest)
-```
-
 A organização em camadas segue a arquitetura da seção 7 do documento: a
 interface chama os serviços, os serviços chamam os repositórios, e só os
 repositórios conhecem o SQL.
