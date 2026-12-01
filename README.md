@@ -1,6 +1,6 @@
 # Sistema de Registro de Vendas e Fiado para Lanchonete
 
-Projeto da disciplina ECOT11A (Laboratório de Engenharia de Software I, UNIFEI).
+Projeto da disciplina ECOT11A (Laboratório de Engenharia de Software, UNIFEI).
 
 ## Como executar (Windows)
 
