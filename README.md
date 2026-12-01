@@ -1,7 +1,6 @@
 # Sistema de Registro de Vendas e Fiado para Lanchonete
 
 Projeto da disciplina ECOT11A (Laboratório de Engenharia de Software I, UNIFEI).
-Implementa o MVP descrito no Documento de Software.
 
 ## Como executar (Windows)
 
@@ -16,6 +15,8 @@ python main.py
 
 No primeiro acesso o sistema pede para criar o usuário do proprietário. O banco
 de dados é criado automaticamente em `data/lanchonete.db`.
+
+Também é possível executar o programa diretamente com o .exe, extraindo o "programa.rar". 
 
 ## Testes
 
