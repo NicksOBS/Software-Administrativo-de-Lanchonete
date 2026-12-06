@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-
+dust/
 # Dados gerados em execução (banco e planilhas das vendas)
 data/
 *.db
