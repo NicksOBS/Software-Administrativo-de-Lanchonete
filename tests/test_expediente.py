@@ -429,3 +429,17 @@ def test_quantidade_inclui_produto_removido(exp, vendas, cardapio):
 def test_periodo_invalido(exp):
     with pytest.raises(ValueError):
         exp.quantidades("ontem")
+
+
+def test_resumo_de_cada_periodo(exp, vendas, cardapio, conn):
+    with conn:
+        conn.execute("INSERT INTO venda (data_hora, forma_pagamento, total_centavos) VALUES "
+                     "('2026-10-31T23:59:59', 'pix', 1000)")
+        vid = conn.execute("SELECT id FROM venda").fetchone()[0]
+        conn.execute("INSERT INTO item_venda (venda_id, produto_id, quantidade, preco_unitario_centavos) "
+                     "VALUES (?, ?, 4, 250)", (vid, cardapio["coxinha"].id))
+    exp.iniciar()
+    vendas.registrar(pedido((cardapio["coxinha"], 2), (cardapio["refri"], 1)), "pix")  # 19,00
+    assert exp.resumo_periodo("hoje") == (3, 1900)
+    assert exp.resumo_periodo("mes_atual") == (3, 1900)
+    assert exp.resumo_periodo("mes_anterior") == (4, 1000)

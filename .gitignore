@@ -7,3 +7,5 @@ __pycache__/
 data/
 *.db
 *.xlsx
+construir_exe
+Lanchonete.spec

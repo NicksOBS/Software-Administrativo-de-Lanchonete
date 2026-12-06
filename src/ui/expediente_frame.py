@@ -109,7 +109,7 @@ class ExpedienteFrame(ctk.CTkFrame):
         periodos.grid_columnconfigure((0, 1, 2), weight=1, uniform="periodo")
         for coluna, (chave, texto) in enumerate(PERIODOS):
             botao = ctk.CTkButton(
-                periodos, text=texto, height=tema.ALTURA_BOTAO, font=tema.FONTE_NORMAL,
+                periodos, text=texto, height=76, font=tema.FONTE_NORMAL,
                 command=lambda c=chave: self._escolher_periodo(c),
             )
             botao.grid(row=0, column=coluna, sticky="ew", padx=2)
@@ -160,8 +160,18 @@ class ExpedienteFrame(ctk.CTkFrame):
                 text="Encerrar expediente", fg_color=tema.COR_ERRO, hover_color="#8A0019",
             )
         self._rotulo_pasta.configure(text=str(self._expedientes.pasta_planilhas()))
+        self._atualizar_resumos_periodos()
         self._pintar_periodos()
         self._carregar_quantidades()
+
+    def _atualizar_resumos_periodos(self) -> None:
+        """Mostra em cada botão de período quantas unidades e quanto foi vendido."""
+        for chave, nome in PERIODOS:
+            unidades, total = self._expedientes.resumo_periodo(chave)
+            plural = "unidade" if unidades == 1 else "unidades"
+            self._botoes_periodo[chave].configure(
+                text=f"{nome}\n{unidades} {plural} · {formatar_reais(total)}"
+            )
 
     def _carregar_quantidades(self) -> None:
         quantidades = self._expedientes.quantidades(self._periodo)

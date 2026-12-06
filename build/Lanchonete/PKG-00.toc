@@ -1,0 +1,60 @@
+('C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+ 'Lanchonete\\build\\Lanchonete\\Lanchonete.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\build\\Lanchonete\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('main',
+   'C:\\Users\\Obara\\OneDrive\\Desktop\\Software administrativo - '
+   'Lanchonete\\main.py',
+   'PYSOURCE')],
+ 'python313.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

@@ -12,7 +12,7 @@ energia: ao reabrir o programa ele continua de onde parou.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable
 
@@ -188,6 +188,14 @@ class ExpedienteService:
         hoje = hoje or self._agora().date()
         inicio, fim = intervalo_do_periodo(periodo, hoje)
         return self._relatorio.quantidades(inicio, fim)
+
+    def resumo_periodo(self, periodo: str, hoje: date | None = None) -> tuple[int, int]:
+        """(unidades vendidas, total vendido em centavos) no período, para mostrar direto na tela."""
+        hoje = hoje or self._agora().date()
+        inicio, fim = intervalo_do_periodo(periodo, hoje)
+        unidades = sum(q.quantidade for q in self._relatorio.quantidades(inicio, fim))
+        ultimo_segundo = (datetime.fromisoformat(fim) - timedelta(seconds=1)).isoformat(timespec="seconds")
+        return unidades, self._relatorio.totais(inicio, ultimo_segundo).total_centavos
 
 
 def _formatar(iso: str) -> str:
